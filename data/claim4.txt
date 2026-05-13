@@ -1,0 +1,16 @@
+Policy Number: POL-555444
+Policyholder Name: Charlie Chaplin
+Effective Dates: 03/01/2026 - 03/01/2027
+Incident Date: 05/05/2026
+Incident Time: 10:00
+Location: Workplace
+Description: Slipped and fell on a wet floor. Broke my arm.
+Claimant: Charlie Chaplin
+Third Parties: None
+Contact Details: charlie@chaplin.com, 555-0400
+Asset Type: Person
+Asset ID: N/A
+Estimated Damage: 50000
+Claim Type: injury
+Attachments: medical_bills.pdf
+Initial Estimate: 50000

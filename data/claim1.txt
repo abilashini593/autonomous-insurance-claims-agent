@@ -1,0 +1,16 @@
+Policy Number: POL-123456
+Policyholder Name: John Doe
+Effective Dates: 01/01/2026 - 12/31/2026
+Incident Date: 05/10/2026
+Incident Time: 14:30
+Location: Main St, Springfield
+Description: I was driving down Main St when another car rear-ended me at a stoplight. Minor bumper damage.
+Claimant: John Doe
+Third Parties: Jane Smith (driver of other car)
+Contact Details: john.doe@email.com, 555-0100
+Asset Type: Automobile
+Asset ID: VIN-987654321
+Estimated Damage: 3500
+Claim Type: Collision
+Attachments: photos.zip
+Initial Estimate: 3500
